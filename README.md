@@ -75,7 +75,8 @@ Run `main.m` after install. The script:
 .
 ├── .gitignore
 ├── LICENSES/
-│   └── MIT.txt
+│   ├── MIT.txt
+│   └── license_earth_sphere.txt
 ├── README.md
 ├── SetTransferProb.m
 ├── main.m
