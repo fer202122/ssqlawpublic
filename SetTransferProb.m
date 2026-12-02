@@ -1,3 +1,6 @@
+% SPDX-FileCopyrightText: 2026 Fernando Gámez Losada <F.GamezLosada@tudelft.nl>
+% SPDX-FileCopyrightText: 2026 Kenshiro Oguri <koguri@purdue.edu>
+% SPDX-License-Identifier: MIT
 % ------------------------------------------------------------- %
 %                    Simulation cases                           %
 % ------------------------------------------------------------- %

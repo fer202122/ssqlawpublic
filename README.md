@@ -175,11 +175,13 @@ This software was developed by:
 
 ## License
 
-All source code files available in this repository (MATLAB scripts) are licensed under a MIT license (see `./LICENSES/MIT.txt`).  
+The function ./src/plotting/earth_sphere.m is licensed under a MathWorks BSD License (see `./LICENSES/license_earth_sphere.txt` file) with copyright © 2016, The MathWorks, Inc
+
+All other source code files (developed by the Author(s)) available in this repository (MATLAB scripts) are licensed under a MIT license (see `./LICENSES/MIT.txt` file).
 
 Copyright notice:
 
-Technische Universiteit Delft hereby disclaims all copyright interest in the program "Code for Enhancement of the Solar Sailing Q-Law for Active Debris Removal" written by the Author(s). 
+Technische Universiteit Delft (TUD) hereby disclaims all copyright interest in the program "Code for Enhancement of the Solar Sailing Q-Law for Active Debris Removal" written by the TUD-employed Author(s). 
 Henri Werij, Faculty of Aerospace Engineering, Technische Universiteit Delft.
 
 © 2026, F. Gámez Losada, K. Oguri
@@ -189,7 +191,8 @@ Henri Werij, Faculty of Aerospace Engineering, Technische Universiteit Delft.
 ## References  
 
 - [Enhancement of the Solar Sailing Q-Law for Active Debris Removal](BLA) 
-- [Solar Sailing Q-Law for Planetocentric, Many-Revolution Sail Orbit Transfers](https://doi.org/10.2514/1.G007103)   
+- [Solar Sailing Q-Law for Planetocentric, Many-Revolution Sail Orbit Transfers][https://doi.org/10.2514/1.G007103](https://doi.org/10.2514/1.G007103)
+- [Earth-sized Sphere with Topography](https://nl.mathworks.com/matlabcentral/fileexchange/27123-earth-sized-sphere-with-topography/files/earth_sphere.m)
 
 ---
 
