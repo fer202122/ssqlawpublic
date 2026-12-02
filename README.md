@@ -192,7 +192,7 @@ Henri Werij, Faculty of Aerospace Engineering, Technische Universiteit Delft.
 ## References  
 
 - [Enhancement of the Solar Sailing Q-Law for Active Debris Removal](BLA) 
-- [Solar Sailing Q-Law for Planetocentric, Many-Revolution Sail Orbit Transfers][https://doi.org/10.2514/1.G007103](https://doi.org/10.2514/1.G007103)
+- Solar Sailing Q-Law for Planetocentric, Many-Revolution Sail Orbit Transfers [https://doi.org/10.2514/1.G007103](https://doi.org/10.2514/1.G007103)
 - [Earth-sized Sphere with Topography](https://nl.mathworks.com/matlabcentral/fileexchange/27123-earth-sized-sphere-with-topography/files/earth_sphere.m)
 
 ---
