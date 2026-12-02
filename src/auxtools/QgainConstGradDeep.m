@@ -18,7 +18,7 @@ Lopt = output.Lopt;
 % oenndotAn = output.oenndot;
 % oenndot analytical values for comparison
 output = COEnnAna(t, COE, COEtarg, prm);
-oenndotAn = output.oenndot;
+oenndotAn = -1*output.oenndot;
 
 % Safeguard for oenndot values close to zero or positive
 oenndot = safeguard(oenndot, COEtarg, prm);
@@ -27,15 +27,15 @@ oenndot = safeguard(oenndot, COEtarg, prm);
 OrbDist = coeDistance(COE, COEtarg);
 
 % tau vector in sma and eccentricity
-tau = -1*abs(OrbDist)./oenndot;
+tau = abs(OrbDist)./oenndot;
 
 % tau partials matrix
 sig = cmptSign(coeDistance(COE, COEtarg));
 dtaudx = zeros(2,2);
-dtaudx(:,1) = (-1)/oenndot(1)*[ sig(1) ;...
-                                    0  ];
-dtaudx(:,2) = (-1)/oenndot(2)*[     0  ;...
-                                sig(2) ];
+dtaudx(:,1) = 1/oenndot(1)*[ sig(1) ;...
+                                 0  ];
+dtaudx(:,2) = 1/oenndot(2)*[     0  ;...
+                             sig(2) ];
 
 % Interpolate weights if time-dependet
 if isstruct(prm.W)

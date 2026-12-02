@@ -22,12 +22,12 @@ h0 = sqrt(sma0*prm.mu); % Initial angular momentum magnitude
 
 if all(prm.Cprms==[2 0 0])
     % Normal vector and primer vector are parallel (ideal model)
-    oenndot(1) = (-1/h0*2*sma0^2)*a0;
+    oenndot(1) = (1/h0*2*sma0^2)*a0;
 
 else
     % Normal vector and primer vector are parallel (optical model)
     acc_opt 	= a0/2 * work_aSRP_hat([0; 0], prm.Cprms);
-    oenndot(1) = (-1/h0*2*sma0^2)*acc_opt(1);
+    oenndot(1) = (1/h0*2*sma0^2)*acc_opt(1);
 
 end
 
@@ -43,14 +43,14 @@ oenndotAn(1) = oenndot(1);
 
 if all(prm.Cprms==[2 0 0])
     % Normal vector and primer vector are perpendicular (ideal model)
-    oenndot(2) = (-1/h0*2*sma0)*(a0*cos(prm.const.coneOpt)^2)*sin(prm.const.coneOpt);
+    oenndot(2) = (1/h0*2*sma0)*(a0*cos(prm.const.coneOpt)^2)*sin(prm.const.coneOpt);
 
 else
     % Normal vector and primer vector are perpendicular (optical model)
     p_oe = (1/h0*2*sma0)*[0 0 1];
     att_opt 	= attLyapunovFB(p_oe, prm.Cprms);
     acc_opt 	= a0/2 * work_aSRP_hat(att_opt, prm.Cprms);
-    oenndot(2) = -p_oe*acc_opt;
+    oenndot(2) = p_oe*acc_opt;
 
 end
 
